@@ -1,0 +1,8 @@
+Release DODENA Shopping Connector v0.3.0
+
+- Add user-confirmed dm cart quantity transfer
+- Preserve Kaufland cart module, branding and Gecko ID
+- Share replay protection across shop routes
+- Remove standalone diagnostic interface and route
+- Handle uncertain responses without automatic retries
+- Extend regression tests and update release documentation
